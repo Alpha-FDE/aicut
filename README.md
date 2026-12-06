@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img alt="Type" src="https://img.shields.io/static/v1?label=type&message=product--showcase&labelColor=333333&color=666666" />
   <img alt="Deployment" src="https://img.shields.io/static/v1?label=deployment&message=local--first&labelColor=333333&color=666666" />
   <img alt="Export" src="https://img.shields.io/static/v1?label=export&message=Jianying%205.9&labelColor=333333&color=666666" />
   <img alt="Org" src="https://img.shields.io/static/v1?label=org&message=AlphaFDE&labelColor=333333&color=666666" />
@@ -17,7 +16,7 @@
 
 ---
 
-> **说明**：本仓库为 **AICUT** 的公开产品展示与说明文档。核心源码由 [AlphaFDE](https://github.com/Alpha-FDE) 私有维护，面向新媒体、电商与外贸团队提供本地部署及 FDE 现场工程（Forward Deployed Engineering）交付服务。
+> **产品说明**：**AICUT** 由 [AlphaFDE（阿尔法前沿部署服务）](https://github.com/Alpha-FDE) 打造与维护，面向新媒体、电商与外贸团队提供本地部署及企业 AI 定制化交付服务。
 
 ## 产品定位
 
@@ -63,11 +62,11 @@
 
 ## 获取与合作
 
-如需了解 AICUT 企业本地部署、素材库定制或 FDE 现场工程交付方案，欢迎访问官网：
+如需了解 AICUT 企业本地部署、素材库定制或企业 AI 落地解决方案，欢迎访问官网：
 
 - 产品矩阵：[alphafde.cn/products](https://alphafde.cn/products)
 - 咨询与合作：[alphafde.cn/contact](https://alphafde.cn/contact)
 
-## 致谢与声明
+## 致谢
 
-AICUT 的产品时间轴交互与工程架构思路借鉴自开源视频剪辑社区生态。本公开仓库仅用于产品功能展示与架构文档介绍，不提供源代码下载或源码构建分发。
+AICUT 的产品时间轴交互与工程架构思路借鉴自开源视频剪辑社区生态。

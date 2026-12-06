@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img alt="Type" src="https://img.shields.io/static/v1?label=type&message=product--showcase&labelColor=333333&color=666666" />
   <img alt="Deployment" src="https://img.shields.io/static/v1?label=deployment&message=local--first&labelColor=333333&color=666666" />
   <img alt="Export" src="https://img.shields.io/static/v1?label=export&message=Jianying%205.9&labelColor=333333&color=666666" />
   <img alt="Org" src="https://img.shields.io/static/v1?label=org&message=AlphaFDE&labelColor=333333&color=666666" />
@@ -17,7 +16,7 @@
 
 ---
 
-> **Note**: This repository serves as the public **product showcase and documentation** for **AICUT**. Core source code is maintained privately by [AlphaFDE](https://github.com/Alpha-FDE), delivering local deployments and Forward Deployed Engineering (FDE) solutions for new media, e-commerce, and cross-border teams.
+> **Overview**: **AICUT** is built and maintained by [AlphaFDE (Alpha Frontier Deployment Engineering)](https://github.com/Alpha-FDE), delivering local-first deployments and custom enterprise AI implementation for new media, e-commerce, and cross-border teams.
 
 ## Overview
 
@@ -68,6 +67,6 @@ For local enterprise deployment, custom media pipeline integration, or AlphaFDE 
 - Products: [alphafde.cn/products](https://alphafde.cn/products)
 - Contact: [alphafde.cn/contact](https://alphafde.cn/contact)
 
-## Acknowledgments & Notice
+## Acknowledgments
 
-AICUT's timeline ergonomics and editing architecture draw inspiration from the broader open-source video-editing ecosystem. This public repository is strictly for product showcase and documentation; source code and distribution builds are not hosted here.
+AICUT's timeline ergonomics and editing architecture draw inspiration from the broader open-source video-editing ecosystem.
